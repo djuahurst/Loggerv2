@@ -19,7 +19,7 @@ public class LoggerFrame extends JFrame{
 		JTextField pathField = new JTextField();
 		//two submit buttons
 		JButton enterPath = new JButton("ENTER PATH");
-		JButton submitChanges = new JButton("UPDATE");
+		JButton submitChanges = new JButton("UPDATE LOG");
 		//text-area box
 		JTextArea contentspace = new JTextArea("Pick a file to edit its content.", 10, 5);
 		
